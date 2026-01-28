@@ -1,0 +1,5 @@
+{
+  "default_ttl_seconds": 86400,
+  "default_max_clicks": 0,
+  "cleanup_interval_minutes": 5
+}
